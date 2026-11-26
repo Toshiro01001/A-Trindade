@@ -61,6 +61,10 @@ a{color:inherit;text-decoration:none}
 .pwd-form button,.back{font-family:var(--display);letter-spacing:2px;font-size:13px;cursor:pointer}
 .pwd-form button{background:var(--accent);color:#141210;border:0;border-radius:2px;padding:0 20px;font-weight:600}
 .pwd-form button:hover{background:var(--accent-hi)}
+/* contraste mínimo de 4,5:1 nos botões das portas Exploração e Mestre */
+body[data-theme="expl"] .pwd-form button{color:#000}
+body[data-theme="mestre"] .pwd-form button{color:#fff}
+body[data-theme="mestre"] .pwd-form button:hover{color:#141210}
 .flash.err{background:color-mix(in srgb,#c0392b 22%,transparent);border:1px solid color-mix(in srgb,#c0392b 55%,transparent);color:#f0b3aa;font-family:var(--display);font-size:12.5px;letter-spacing:1px;padding:9px 12px;border-radius:2px;margin-bottom:6px}
 .flash.err:empty{display:none}
 .ghost-link{display:inline-block;margin-top:6px;color:var(--ink-dim);font-family:var(--display);font-size:12px;letter-spacing:2px}
