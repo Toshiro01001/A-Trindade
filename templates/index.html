@@ -12,7 +12,7 @@
     {% for slug, cl in CLASSES.items() %}
     <a class="door" data-c="{{ cl.tema }}" href="{{ url_for('classe', slug=slug) }}">
       <svg class="dseal" data-seal="{{ cl.seal }}" viewBox="0 0 300 300" aria-hidden="true"></svg>
-      <h3>{{ cl.nome }}</h3>
+      <h2>{{ cl.nome }}</h2>
       <p>{{ cl.papel }}</p>
       <span class="enter">{{ 'Entrar' if unlocked.get(slug) else 'Autenticar' }}
         {% if unlocked.get(slug) %}<span class="unlock-dot">●</span>{% else %}<span class="lock">⚿</span>{% endif %}</span>

@@ -19,7 +19,7 @@ MESTRE_ITER = 200000
 
 OUT = pathlib.Path("docs")
 
-VER = "5"  # muda a cada build para furar o cache do navegador
+VER = "6"  # muda a cada build para furar o cache do navegador
 
 def url_for(endpoint, **kw):
     if endpoint == "static":
